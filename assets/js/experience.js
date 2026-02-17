@@ -11,6 +11,13 @@ const exp = [
     time: "(May, 2025 - present)",
     desp: "<li>Co-founded a data science startup focused on developing innovative AI solutions for business intelligence.</li> <li>Led data analysis projects and developed machine learning models to drive business insights.</li> <li>Managed client relationships and delivered data-driven solutions to improve operational efficiency.</li>",
   },
+  {
+    title: "Software Developer Intern",
+    cardImage: "assets/images/experience-page/trouvay.png",
+    place: "Trouvay",
+    time: "(Sep, 2025 - Dec, 2025)",
+    desp: "<li>Built secure web workflows for role-based access and controlled file handling, supporting privacy-focused requirements.</li> <li>Reproduced and diagnosed issues across authentication and storage flows using logs and repeatable steps, then verified fixes through retesting.</li> <li>Improved release stability by testing key user journeys and catching defects early during team merges.</li> <li>Wrote clear setup and run documentation so teammates can onboard faster and reproduce results across different machines.</li> <li>Worked closely with teammates to clarify requirements, track progress, and deliver features on time.</li>",
+  },
 ];
 
 const showCards2 = () => {
